@@ -28,10 +28,12 @@ I'm also building **HelpDesk**, a multi-tenant support platform with Django REST
 
 ### Side project
 
-<a href="https://github.com/KhunshanShahid/AI-Receptionist"><picture>
+<a href="https://github.com/KhunshanShahid/AI-Receptionist">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./reception-dark.svg" />
   <img src="./reception-light.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." />
-</picture></a>
+</picture>
+</a>
 
 ### Open source
 
