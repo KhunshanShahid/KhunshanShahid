@@ -6,13 +6,13 @@ I have 4+ years of experience building production software. My strongest area is
 
 I use AI agents through the whole development cycle: requirements, solution design, implementation, testing, debugging, refactoring and documentation. The engineering decisions and the final review stay with me.
 
-I'm also doing an MS in Artificial Intelligence at UMT, Lahore.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khunshan--shahid-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/khunshan-shahid)
 
 ### What I do at Dubizzle Labs
 
 **Senior Software Engineer**, working on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**
+
+<img src="./listing-page.svg" width="100%" alt="A listing page with the parts I work on: search, frontend, AI agents, technical SEO, Arabic and English layouts, and Core Web Vitals" />
 
 | Area | My work |
 | --- | --- |
@@ -29,10 +29,9 @@ I'm also doing an MS in Artificial Intelligence at UMT, Lahore.
 
 ### Projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **HelpDesk** (in progress) | Multi-tenant support platform with search, caching and background jobs | Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery, RabbitMQ |
-| [**AI Receptionist**](https://github.com/KhunshanShahid/AI-Receptionist) | Answers questions from business PDFs, books tables through conversation, and takes voice calls in the browser | FastAPI, ChromaDB, Groq, React |
+<a href="https://github.com/KhunshanShahid/AI-Receptionist"><img src="./receptionist.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." /></a>
+
+**HelpDesk** (in progress): a multi-tenant support platform with search, caching and background jobs, built with Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery and RabbitMQ.
 
 ### Earlier work
 
