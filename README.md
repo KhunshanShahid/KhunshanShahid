@@ -1,31 +1,70 @@
 <img src="./banner.svg" width="100%" alt="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs, working on OLX Pakistan and dubizzle Egypt" />
 
-I'm a full-stack engineer with 4+ years of experience, strongest in React, Next.js and TypeScript. At **Dubizzle Labs**, the tech arm of Dubizzle Group, I work on two classifieds marketplaces:
+### AI-native full-stack engineer
 
-- **[OLX Pakistan](https://www.olx.com.pk)**
-- **[dubizzle Egypt](https://www.dubizzle.com.eg)**, formerly OLX Egypt, in English and right-to-left Arabic
+I have 4+ years of experience building production software. My strongest area is React.js, Next.js and TypeScript, backed by hands-on backend work in Python, Django, Node.js and NestJS.
 
-I use AI coding agents every day to explore code, plan, debug and refactor, and I review everything they write.
+I use AI agents through the whole development cycle: requirements, solution design, implementation, testing, debugging, refactoring and documentation. The engineering decisions and the final review stay with me.
 
-<a href="https://www.linkedin.com/in/khunshan-shahid"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0f1b2d?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+I'm also doing an MS in Artificial Intelligence at UMT, Lahore.
 
-<img src="./search.svg" width="100%" alt="How a search travels: search page, API, Elasticsearch, results. I work on the search page, Elasticsearch queries, results and technical SEO." />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khunshan--shahid-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/khunshan-shahid)
 
-<a href="https://github.com/KhunshanShahid/AI-Receptionist"><img src="./receptionist.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." /></a>
+### What I do at Dubizzle Labs
 
-### Also building
+**Senior Software Engineer**, working on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**
 
-A multi-tenant **HelpDesk** platform with Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery and RabbitMQ. I'm also studying for an MS in Artificial Intelligence at UMT, Lahore.
+| Area | My work |
+| --- | --- |
+| **Frontend** | Building and evolving the OLX frontend in React.js, Next.js and TypeScript, with reusable components and support for English and right-to-left Arabic |
+| **Search and backend** | Optimizing Elasticsearch queries and connecting the frontend to search through APIs |
+| **Technical SEO** | Structured data, URL structure and Core Web Vitals, so pages load faster and are easier to find |
+| **Architecture** | Shaping technical solutions that fit product requirements and stay maintainable as the platform grows |
+| **AI-native engineering** | Bringing agentic workflows into codebase analysis, planning, debugging and refactoring, with human review |
+| **Product delivery** | Working with product and business teams from requirements to release |
 
-### Before Dubizzle Labs
+### Open source
 
-- **Offline-first maps** at Techtimize: custom sync for a geospatial platform used where signal is poor
-- **Payments** at Techtimize: one subscription system across Stripe and in-app purchases
-- **Component library** at Techtimize: a private npm package in TypeScript and Storybook, used in several live apps
-- **Inventory dashboard** at Xpert Prime: live data from Amazon, QuickBooks and OrderDesk, which improved tracking accuracy by 20%
+**[NotifyHub](https://github.com/imanali2237/notifyhub)**: self-hosted email and in-app notifications, built with NestJS, TypeScript, React, Redis and BullMQ. I'm joining as a contributor.
 
-<img src="./career.svg" width="100%" alt="Career: Devsinc from January 2022, Xpert Prime from October 2022, Techtimize from November 2023, Dubizzle Labs from June 2025 to now" />
+### Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **HelpDesk** (in progress) | Multi-tenant support platform with search, caching and background jobs | Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery, RabbitMQ |
+| [**AI Receptionist**](https://github.com/KhunshanShahid/AI-Receptionist) | Answers questions from business PDFs, books tables through conversation, and takes voice calls in the browser | FastAPI, ChromaDB, Groq, React |
+
+### Earlier work
+
+- **Offline-first mapping** (Techtimize): custom sync for a geospatial platform used in low-connectivity areas
+- **Payments** (Techtimize): one subscription system across Stripe and in-app purchases
+- **Component library** (Techtimize): a private npm package in TypeScript and Storybook, used in several live apps
+- **Inventory dashboard** (Xpert Prime): live data from Amazon, QuickBooks and OrderDesk, which improved tracking accuracy by 20%
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,python,django,fastapi,nodejs,nestjs,postgres,mongodb,elasticsearch,redis,rabbitmq,docker&perline=8" alt="React, Next.js, TypeScript, JavaScript, Redux, Python, Django, FastAPI, Node.js, NestJS, PostgreSQL, MongoDB, Elasticsearch, Redis, RabbitMQ, Docker" />
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux" alt="React, Next.js, TypeScript, JavaScript, Redux" height="44" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,nestjs,express" alt="Python, Django, FastAPI, Node.js, NestJS, Express" height="44" />
+
+**Data and infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,elasticsearch,redis,rabbitmq,prisma,docker" alt="PostgreSQL, MongoDB, Elasticsearch, Redis, RabbitMQ, Prisma, Docker" height="44" />
+
+<details>
+<summary><b>Experience</b></summary>
+<br>
+
+| Role | Company | Dates |
+| --- | --- | --- |
+| Senior Software Engineer | Dubizzle Labs | Jun 2026 to present |
+| Software Engineer II | Dubizzle Labs | Jun 2025 to Jun 2026 |
+| Software Engineer | Techtimize | Nov 2023 to Jun 2025 |
+| Associate Software Engineer | Xpert Prime | Oct 2022 to Nov 2023 |
+| React Developer (joined as MERN trainee) | Devsinc | Jan 2022 to Oct 2022 |
+
+</details>
