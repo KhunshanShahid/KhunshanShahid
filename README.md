@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs, working on OLX Pakistan and dubizzle Egypt" />
+<img src="./search-hero.svg" width="100%" alt="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs, working on OLX Pakistan and dubizzle Egypt" />
 
 ### AI-native full-stack engineer
 
