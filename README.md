@@ -1,4 +1,4 @@
-<img src="./hero.svg" width="100%" alt="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs, working on OLX Pakistan and dubizzle Egypt" />
+<img src="./banner.svg" width="100%" alt="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs, working on OLX Pakistan and dubizzle Egypt" />
 
 I'm a full-stack engineer with 4+ years of experience, strongest in React, Next.js and TypeScript. At **Dubizzle Labs**, the tech arm of Dubizzle Group, I work on two classifieds marketplaces:
 
@@ -7,7 +7,7 @@ I'm a full-stack engineer with 4+ years of experience, strongest in React, Next.
 
 I use AI coding agents every day to explore code, plan, debug and refactor, and I review everything they write.
 
-<a href="https://www.linkedin.com/in/khunshan-shahid"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-2436d9?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/khunshan-shahid"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0f1b2d?style=for-the-badge" alt="Connect on LinkedIn" /></a>
 
 <img src="./search.svg" width="100%" alt="How a search travels: search page, API, Elasticsearch, results. I work on the search page, Elasticsearch queries, results and technical SEO." />
 
