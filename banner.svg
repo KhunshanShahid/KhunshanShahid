@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Khunshan Shahid, Senior Software Engineer at Dubizzle Labs">
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.q{opacity:0;animation:q 12s infinite}
+.r{animation:r 4s ease-out infinite}
+.c{animation:c 1s steps(1) infinite}
+@keyframes q{0%,31%{opacity:1}33%,100%{opacity:0}}
+@keyframes r{0%{opacity:0}15%,100%{opacity:1}}
+@keyframes c{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.q,.r,.c{animation:none}.q1{opacity:1}}
+</style>
+<rect width="1200" height="340" rx="18" fill="#0f1b2d"/>
+<text x="64" y="142" font-size="62" font-weight="700" fill="#f5f1e8">Khunshan Shahid</text>
+<text x="66" y="190" font-size="25" fill="#ffb454">Senior Software Engineer, Dubizzle Labs</text>
+<text x="66" y="228" font-size="21" fill="#9fb2c8">Full-stack web, search and AI-assisted engineering</text>
+<text x="66" y="260" font-size="21" fill="#9fb2c8">Lahore, Pakistan</text>
+<g transform="translate(700 58)">
+<rect width="440" height="54" rx="27" fill="#f5f1e8"/>
+<circle cx="30" cy="25" r="8" fill="none" stroke="#0f1b2d" stroke-width="3"/><path d="M36 31l7 7" stroke="#0f1b2d" stroke-width="3" stroke-linecap="round"/>
+<g class="m" font-size="19" fill="#0f1b2d">
+<text class="q q1" x="58" y="33">full-stack engineer</text>
+<text class="q" x="58" y="33" style="animation-delay:4s">elasticsearch tuning</text>
+<text class="q" x="58" y="33" style="animation-delay:8s">agentic workflows</text>
+</g>
+<rect class="c" x="404" y="16" width="3" height="22" fill="#e4572e"/>
+<g fill="#1b2c45"><rect y="72" width="440" height="44" rx="8"/><rect y="124" width="440" height="44" rx="8"/><rect y="176" width="440" height="44" rx="8"/></g>
+<g class="m" font-size="16"><text class="r" x="124" y="100" fill="#ffb454">React, Next.js, TypeScript</text><text class="r" x="124" y="152" fill="#5cc8a8">Python, Django, Node.js</text><text class="r" x="124" y="204" fill="#6ea8fe">Agents, RAG, code review</text></g>
+<g class="m" font-size="16" fill="#dbe4ee"><text x="20" y="100">Frontend</text><text x="20" y="152">Backend</text><text x="20" y="204">AI</text></g>
+</g>
+</svg>
