@@ -10,19 +10,28 @@ I use AI agents through the whole development cycle: requirements, solution desi
 
 ### Current work
 
-I work on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**, from product requirements to release.
+**Senior Software Engineer at Dubizzle Labs.** I joined in June 2025 and became Senior in June 2026. I work on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**, from product requirements to release.
 
-<img src="./current-work.svg" width="100%" alt="Dubizzle Labs, Senior Software Engineer. Frontend: the OLX frontend in React, Next.js and TypeScript. Search: Elasticsearch query tuning and APIs. Technical SEO: structured data, URLs and Core Web Vitals. Arabic and English: interfaces in both reading directions. Architecture: maintainable solutions. AI-native workflow: agents help plan, debug and refactor, and I review it all." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./now-dark.svg" />
+  <img src="./now-light.svg" width="100%" alt="Dubizzle Labs, Senior Software Engineer. Frontend: the OLX frontend in React, Next.js and TypeScript. Search: Elasticsearch query tuning and APIs. Technical SEO: structured data, URLs and Core Web Vitals. Arabic and English: interfaces in both reading directions. Architecture: maintainable solutions. AI-native workflow: agents help plan, debug and refactor, and I review it all." />
+</picture>
 
 I'm also building **HelpDesk**, a multi-tenant support platform with Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery and RabbitMQ.
 
 ### Earlier work
 
-<img src="./earlier-work.svg" width="100%" alt="Offline-first maps at Techtimize: custom sync for a geospatial platform in low-connectivity areas. Payments at Techtimize: one subscription system across Stripe and in-app purchases. Component library at Techtimize: a private npm package in TypeScript and Storybook. Inventory dashboard at Xpert Prime: live Amazon, QuickBooks and OrderDesk data, with 20% better tracking accuracy." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./before-dark.svg" />
+  <img src="./before-light.svg" width="100%" alt="Offline-first maps at Techtimize: custom sync for a geospatial platform in low-connectivity areas. Payments at Techtimize: one subscription system across Stripe and in-app purchases. Component library at Techtimize: a private npm package in TypeScript and Storybook. Inventory dashboard at Xpert Prime: live Amazon, QuickBooks and OrderDesk data, with 20% better tracking accuracy. React Developer at Devsinc, January to October 2022." />
+</picture>
 
 ### Side project
 
-<a href="https://github.com/KhunshanShahid/AI-Receptionist"><img src="./receptionist.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." /></a>
+<a href="https://github.com/KhunshanShahid/AI-Receptionist"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./reception-dark.svg" />
+  <img src="./reception-light.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." />
+</picture></a>
 
 ### Open source
 
@@ -41,17 +50,3 @@ I'm also building **HelpDesk**, a multi-tenant support platform with Django REST
 **Data and infrastructure**
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,elasticsearch,redis,rabbitmq,prisma,docker" alt="PostgreSQL, MongoDB, Elasticsearch, Redis, RabbitMQ, Prisma, Docker" height="44" />
-
-<details>
-<summary><b>Experience</b></summary>
-<br>
-
-| Role | Company | Dates |
-| --- | --- | --- |
-| Senior Software Engineer | Dubizzle Labs | Jun 2026 to present |
-| Software Engineer II | Dubizzle Labs | Jun 2025 to Jun 2026 |
-| Software Engineer | Techtimize | Nov 2023 to Jun 2025 |
-| Associate Software Engineer | Xpert Prime | Oct 2022 to Nov 2023 |
-| React Developer (joined as MERN trainee) | Devsinc | Jan 2022 to Oct 2022 |
-
-</details>
