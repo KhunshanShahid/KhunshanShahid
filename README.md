@@ -8,37 +8,25 @@ I use AI agents through the whole development cycle: requirements, solution desi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khunshan--shahid-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/khunshan-shahid)
 
-### What I do at Dubizzle Labs
+### Current work
 
-**Senior Software Engineer**, working on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**
+I work on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**, from product requirements to release.
 
-<img src="./listing-page.svg" width="100%" alt="A listing page with the parts I work on: search, frontend, AI agents, technical SEO, Arabic and English layouts, and Core Web Vitals" />
+<img src="./current-work.svg" width="100%" alt="Dubizzle Labs, Senior Software Engineer. Frontend: the OLX frontend in React, Next.js and TypeScript. Search: Elasticsearch query tuning and APIs. Technical SEO: structured data, URLs and Core Web Vitals. Arabic and English: interfaces in both reading directions. Architecture: maintainable solutions. AI-native workflow: agents help plan, debug and refactor, and I review it all." />
 
-| Area | My work |
-| --- | --- |
-| **Frontend** | Building and evolving the OLX frontend in React.js, Next.js and TypeScript, with reusable components and support for English and right-to-left Arabic |
-| **Search and backend** | Optimizing Elasticsearch queries and connecting the frontend to search through APIs |
-| **Technical SEO** | Structured data, URL structure and Core Web Vitals, so pages load faster and are easier to find |
-| **Architecture** | Shaping technical solutions that fit product requirements and stay maintainable as the platform grows |
-| **AI-native engineering** | Bringing agentic workflows into codebase analysis, planning, debugging and refactoring, with human review |
-| **Product delivery** | Working with product and business teams from requirements to release |
+I'm also building **HelpDesk**, a multi-tenant support platform with Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery and RabbitMQ.
+
+### Earlier work
+
+<img src="./earlier-work.svg" width="100%" alt="Offline-first maps at Techtimize: custom sync for a geospatial platform in low-connectivity areas. Payments at Techtimize: one subscription system across Stripe and in-app purchases. Component library at Techtimize: a private npm package in TypeScript and Storybook. Inventory dashboard at Xpert Prime: live Amazon, QuickBooks and OrderDesk data, with 20% better tracking accuracy." />
+
+### Side project
+
+<a href="https://github.com/KhunshanShahid/AI-Receptionist"><img src="./receptionist.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." /></a>
 
 ### Open source
 
 **[NotifyHub](https://github.com/imanali2237/notifyhub)**: self-hosted email and in-app notifications, built with NestJS, TypeScript, React, Redis and BullMQ. I'm joining as a contributor.
-
-### Projects
-
-<a href="https://github.com/KhunshanShahid/AI-Receptionist"><img src="./receptionist.svg" width="100%" alt="AI Receptionist: reads business PDFs, answers questions, books tables and takes voice calls. Built with FastAPI, ChromaDB, Groq and React." /></a>
-
-**HelpDesk** (in progress): a multi-tenant support platform with search, caching and background jobs, built with Django REST Framework, PostgreSQL, Elasticsearch, Redis, Celery and RabbitMQ.
-
-### Earlier work
-
-- **Offline-first mapping** (Techtimize): custom sync for a geospatial platform used in low-connectivity areas
-- **Payments** (Techtimize): one subscription system across Stripe and in-app purchases
-- **Component library** (Techtimize): a private npm package in TypeScript and Storybook, used in several live apps
-- **Inventory dashboard** (Xpert Prime): live data from Amazon, QuickBooks and OrderDesk, which improved tracking accuracy by 20%
 
 ### Tools
 
