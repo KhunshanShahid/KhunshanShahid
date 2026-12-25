@@ -13,8 +13,8 @@ I use AI agents through the whole development cycle: requirements, solution desi
 **Senior Software Engineer at Dubizzle Labs**, working on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**. I take features from requirements to release.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg" />
-  <img src="./work-light.svg" width="100%" alt="Frontend: OLX Pakistan and dubizzle Egypt in React, Next.js and TypeScript. Backend and search: Elasticsearch query tuning for OLX, and HelpDesk, a multi-tenant support platform with Django, RabbitMQ, Celery, Redis and PostgreSQL. SEO and speed: structured data and Core Web Vitals. AI workflow: Claude Code and agentic workflows, with human review." />
+  <source media="(prefers-color-scheme: dark)" srcset="./work2-dark.svg" />
+  <img src="./work2-light.svg" width="100%" alt="Frontend: OLX Pakistan and dubizzle Egypt in React, Next.js and TypeScript. Backend and search: Elasticsearch query tuning for OLX, and Django services for HelpDesk with RabbitMQ, Celery, Redis and PostgreSQL. SEO and speed: structured data and Core Web Vitals. AI workflow: Claude Code and agentic workflows, with human review." />
 </picture>
 
 ### Before
@@ -26,6 +26,11 @@ I use AI agents through the whole development cycle: requirements, solution desi
 
 ### Building
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./build-helpdesk-dark.svg" />
+  <img src="./build-helpdesk-light.svg" width="100%" alt="HelpDesk, in progress: a multi-tenant support platform with search, caching and background jobs. Django REST Framework, PostgreSQL, RabbitMQ, Celery, Redis, Elasticsearch." />
+</picture>
+
 <a href="https://github.com/KhunshanShahid/AI-Receptionist">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./make-receptionist-dark.svg" />
@@ -33,9 +38,11 @@ I use AI agents through the whole development cycle: requirements, solution desi
 </picture>
 </a>
 
+### Open source
+
 <a href="https://github.com/imanali2237/notifyhub">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./make-notifyhub-dark.svg" />
-  <img src="./make-notifyhub-light.svg" width="100%" alt="NotifyHub, open source: self-hosted email and in-app notifications. Khunshan is joining as a contributor." />
+  <source media="(prefers-color-scheme: dark)" srcset="./oss-notifyhub-dark.svg" />
+  <img src="./oss-notifyhub-light.svg" width="100%" alt="NotifyHub by Iman Ali: open source, self-hosted email and in-app notifications. Getting started as a contributor." />
 </picture>
 </a>
