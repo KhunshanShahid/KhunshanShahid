@@ -13,29 +13,29 @@ I use AI agents through the whole development cycle: requirements, solution desi
 **Senior Software Engineer at Dubizzle Labs**, working on **[OLX Pakistan](https://www.olx.com.pk)** and **[dubizzle Egypt](https://www.dubizzle.com.eg)**. I take features from requirements to release.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg" />
-  <img src="./stack-light.svg" width="100%" alt="Frontend: OLX Pakistan and dubizzle Egypt in React, Next.js and TypeScript. Search: Elasticsearch query tuning. Backend: HelpDesk, a multi-tenant support platform with Django, RabbitMQ, Celery, Redis, PostgreSQL and Elasticsearch. SEO and speed: structured data, URL structure and Core Web Vitals. AI workflow: Claude Code and agentic workflows." />
+  <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg" />
+  <img src="./work-light.svg" width="100%" alt="Frontend: OLX Pakistan and dubizzle Egypt in React, Next.js and TypeScript. Backend and search: Elasticsearch query tuning for OLX, and HelpDesk, a multi-tenant support platform with Django, RabbitMQ, Celery, Redis and PostgreSQL. SEO and speed: structured data and Core Web Vitals. AI workflow: Claude Code and agentic workflows, with human review." />
 </picture>
 
 ### Before
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./past-dark.svg" />
-  <img src="./past-light.svg" width="100%" alt="Techtimize, 2023 to 2025: offline map sync, payments and a shared component library. Xpert Prime, 2022 to 2023: inventory dashboard on live Amazon and QuickBooks data. Devsinc, 2022: from trainee to React developer." />
+  <source media="(prefers-color-scheme: dark)" srcset="./history-dark.svg" />
+  <img src="./history-light.svg" width="100%" alt="Techtimize, Software Engineer, 2023 to 2025: an offline-first geospatial gold prospecting app with custom sync, a private npm component library in TypeScript and Storybook, and one subscription system for Stripe and in-app purchases. Full-stack work in Next.js, NestJS, MongoDB and Prisma. Xpert Prime, 2022 to 2023: inventory dashboard on live Amazon, QuickBooks and OrderDesk data, with 20% better accuracy. Devsinc, 2022: from MERN trainee to React developer." />
 </picture>
 
 ### Building
 
 <a href="https://github.com/KhunshanShahid/AI-Receptionist">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./b-receptionist-dark.svg" />
-  <img src="./b-receptionist-light.svg" width="100%" alt="AI Receptionist: answers from PDFs and books tables, by chat or voice. FastAPI, ChromaDB, Groq, React." />
+  <source media="(prefers-color-scheme: dark)" srcset="./make-receptionist-dark.svg" />
+  <img src="./make-receptionist-light.svg" width="100%" alt="AI Receptionist: answers from PDFs and books tables, by chat or voice. FastAPI, ChromaDB, Groq, React." />
 </picture>
 </a>
 
 <a href="https://github.com/imanali2237/notifyhub">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./b-notifyhub-dark.svg" />
-  <img src="./b-notifyhub-light.svg" width="100%" alt="NotifyHub, open source: self-hosted email and in-app notifications. Khunshan is joining as a contributor." />
+  <source media="(prefers-color-scheme: dark)" srcset="./make-notifyhub-dark.svg" />
+  <img src="./make-notifyhub-light.svg" width="100%" alt="NotifyHub, open source: self-hosted email and in-app notifications. Khunshan is joining as a contributor." />
 </picture>
 </a>
